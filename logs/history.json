@@ -1,0 +1,1374 @@
+[
+  {
+    "receivedAt": "2025-10-31T03:03:40.364Z",
+    "payload": {
+      "id": "1234",
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 1234 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:03:40.364Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:03:40.698Z",
+    "payload": {
+      "id": "5678",
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 5678 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:03:40.698Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:03:41.030Z",
+    "payload": {
+      "id": "9012",
+      "action": "cancel_appointment",
+      "reason": "client no-show",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 9012 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:03:41.030Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:03:41.362Z",
+    "payload": {
+      "id": "3456",
+      "action": "reschedule_appointment",
+      "reason": "client requested earlier slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 3456 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:03:41.362Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:03:41.681Z",
+    "payload": {
+      "id": "7890",
+      "action": "cancel_appointment",
+      "reason": "duplicate booking",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 7890 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:03:41.681Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:03:42.013Z",
+    "payload": {
+      "id": "1122",
+      "action": "reschedule_appointment",
+      "reason": "client requested later slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 1122 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:03:42.013Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:03:42.349Z",
+    "payload": {
+      "id": "3344",
+      "action": "cancel_appointment",
+      "reason": "client unavailable",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 3344 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:03:42.349Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:03:42.677Z",
+    "payload": {
+      "id": "5566",
+      "action": "reschedule_appointment",
+      "reason": "internal reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 5566 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:03:42.677Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:03:42.994Z",
+    "payload": {
+      "id": "7788",
+      "action": "cancel_appointment",
+      "reason": "client requested refund",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 7788 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:03:42.994Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:03:43.323Z",
+    "payload": {
+      "id": "9900",
+      "action": "reschedule_appointment",
+      "reason": "client requested weekend slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 9900 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:03:43.323Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:14:05.891Z",
+    "payload": {
+      "id": 941,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 941 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:14:05.891Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:14:09.474Z",
+    "payload": {
+      "id": 4956,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 4956 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:14:09.474Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:14:12.690Z",
+    "payload": {
+      "id": 8872,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 8872 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:14:12.690Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:14:15.243Z",
+    "payload": {
+      "id": 5779,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 5779 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:14:15.243Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:14:17.874Z",
+    "payload": {
+      "id": 6475,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 6475 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:14:17.874Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T03:14:19.747Z",
+    "payload": {
+      "id": 1389,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 1389 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T03:14:19.747Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:10.386Z",
+    "payload": {
+      "id": "1234",
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 1234 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:10.386Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:10.724Z",
+    "payload": {
+      "id": "5678",
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 5678 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:10.724Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:11.060Z",
+    "payload": {
+      "id": "9012",
+      "action": "cancel_appointment",
+      "reason": "client no-show",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 9012 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:11.060Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:11.394Z",
+    "payload": {
+      "id": "3456",
+      "action": "reschedule_appointment",
+      "reason": "client requested earlier slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 3456 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:11.394Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:11.717Z",
+    "payload": {
+      "id": "7890",
+      "action": "cancel_appointment",
+      "reason": "duplicate booking",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 7890 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:11.717Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:12.031Z",
+    "payload": {
+      "id": "1122",
+      "action": "reschedule_appointment",
+      "reason": "client requested later slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 1122 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:12.031Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:12.354Z",
+    "payload": {
+      "id": "3344",
+      "action": "cancel_appointment",
+      "reason": "client unavailable",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 3344 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:12.354Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:12.670Z",
+    "payload": {
+      "id": "5566",
+      "action": "reschedule_appointment",
+      "reason": "internal reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 5566 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:12.670Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:12.983Z",
+    "payload": {
+      "id": "7788",
+      "action": "cancel_appointment",
+      "reason": "client requested refund",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 7788 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:12.983Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:13.301Z",
+    "payload": {
+      "id": "9900",
+      "action": "reschedule_appointment",
+      "reason": "client requested weekend slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 9900 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:13.301Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:21.547Z",
+    "payload": {
+      "id": 9447,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 9447 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:21.547Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:23.472Z",
+    "payload": {
+      "id": 666,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 666 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:23.472Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T14:40:25.907Z",
+    "payload": {
+      "id": 971,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "🤖 A IA processou o ID 971 com sucesso.",
+      "status": "OK",
+      "timestamp": "2025-10-31T14:40:25.907Z"
+    }
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:09.271Z",
+    "payload": {
+      "id": "1234",
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Erro ao processar ID 1234. Tente novamente.",
+      "status": "error",
+      "processedAt": "2025-10-31T19:02:09.607Z",
+      "engine": "FutureFund VAPI Mock v1.0"
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:09.654Z",
+    "payload": {
+      "id": "5678",
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5678 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:10.091Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 431
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:10.428Z",
+    "payload": {
+      "id": "9012",
+      "action": "cancel_appointment",
+      "reason": "client no-show",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 9012 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:10.714Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 271
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:11.035Z",
+    "payload": {
+      "id": "3456",
+      "action": "reschedule_appointment",
+      "reason": "client requested earlier slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 3456 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:11.330Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 280
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:11.655Z",
+    "payload": {
+      "id": "7890",
+      "action": "cancel_appointment",
+      "reason": "duplicate booking",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 7890 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:11.826Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 160
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:12.159Z",
+    "payload": {
+      "id": "1122",
+      "action": "reschedule_appointment",
+      "reason": "client requested later slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 1122 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:12.851Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 684
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:13.182Z",
+    "payload": {
+      "id": "3344",
+      "action": "cancel_appointment",
+      "reason": "client unavailable",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 3344 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:13.784Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 588
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:14.105Z",
+    "payload": {
+      "id": "5566",
+      "action": "reschedule_appointment",
+      "reason": "internal reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5566 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:14.764Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 654
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:15.087Z",
+    "payload": {
+      "id": "7788",
+      "action": "cancel_appointment",
+      "reason": "client requested refund",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 7788 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:15.314Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 221
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:15.643Z",
+    "payload": {
+      "id": "9900",
+      "action": "reschedule_appointment",
+      "reason": "client requested weekend slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 9900 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:16.206Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 557
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:50.974Z",
+    "payload": {
+      "id": 823,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 823 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:51.594Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 611
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:52.358Z",
+    "payload": {
+      "id": 3662,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 3662 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:52.691Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 332
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:54.222Z",
+    "payload": {
+      "id": 1407,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 1407 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:02:54.680Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 444
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:02:55.655Z",
+    "payload": {
+      "id": 2536,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Erro ao processar ID 2536. Tente novamente.",
+      "status": "error",
+      "processedAt": "2025-10-31T19:02:56.274Z",
+      "engine": "FutureFund VAPI Mock v1.0"
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:03:01.556Z",
+    "payload": {
+      "id": 4222,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 4222 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:03:01.935Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 364
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:03:02.171Z",
+    "payload": {
+      "id": 6377,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 6377 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:03:02.872Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 686
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T19:03:03.501Z",
+    "payload": {
+      "id": 1839,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 1839 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-10-31T19:03:03.839Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 337
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T22:11:25.040Z",
+    "payload": {
+      "id": 115,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 115 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-10-31T22:11:25.416Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 361
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-10-31T22:11:26.010Z",
+    "payload": {
+      "id": 5779,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5779 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-10-31T22:11:26.150Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 137
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:05:16.224Z",
+    "payload": {
+      "id": "1234",
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 1234 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:05:16.885Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 656
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:05:17.182Z",
+    "payload": {
+      "id": "5678",
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5678 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:05:17.444Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 243
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:05:17.742Z",
+    "payload": {
+      "id": "9012",
+      "action": "cancel_appointment",
+      "reason": "client no-show",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 9012 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:05:18.415Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 662
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:05:18.693Z",
+    "payload": {
+      "id": "3456",
+      "action": "reschedule_appointment",
+      "reason": "client requested earlier slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 3456 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:05:19.224Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 515
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:05:19.511Z",
+    "payload": {
+      "id": "7890",
+      "action": "cancel_appointment",
+      "reason": "duplicate booking",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Erro ao processar ID 7890. Tente novamente.",
+      "status": "error",
+      "processedAt": "2025-11-01T01:05:19.803Z",
+      "engine": "FutureFund VAPI Mock v1.0"
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:05:20.087Z",
+    "payload": {
+      "id": "1122",
+      "action": "reschedule_appointment",
+      "reason": "client requested later slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 1122 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:05:20.303Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 209
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:05:20.591Z",
+    "payload": {
+      "id": "3344",
+      "action": "cancel_appointment",
+      "reason": "client unavailable",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 3344 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:05:21.000Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 391
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:05:21.288Z",
+    "payload": {
+      "id": "5566",
+      "action": "reschedule_appointment",
+      "reason": "internal reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5566 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:05:21.744Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 441
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:05:22.018Z",
+    "payload": {
+      "id": "7788",
+      "action": "cancel_appointment",
+      "reason": "client requested refund",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 7788 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:05:22.334Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 311
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:05:22.614Z",
+    "payload": {
+      "id": "9900",
+      "action": "reschedule_appointment",
+      "reason": "client requested weekend slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 9900 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:05:22.919Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 291
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:08:11.020Z",
+    "payload": {
+      "id": 4463,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 4463 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:08:11.238Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 214
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:08:11.881Z",
+    "payload": {
+      "id": 1613,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 1613 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:08:12.249Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 354
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:08:12.810Z",
+    "payload": {
+      "id": 335,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 335 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:08:13.395Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 578
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:08:17.339Z",
+    "payload": {
+      "id": 411,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 411 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:08:17.650Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 294
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:08:18.106Z",
+    "payload": {
+      "id": 6786,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 6786 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:08:18.416Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 302
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:08:22.449Z",
+    "payload": {
+      "id": 5428,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5428 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:08:22.781Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 327
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:11.960Z",
+    "payload": {
+      "id": "1234",
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 1234 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:12.639Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 675
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:12.931Z",
+    "payload": {
+      "id": "5678",
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5678 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:13.508Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 562
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:13.782Z",
+    "payload": {
+      "id": "9012",
+      "action": "cancel_appointment",
+      "reason": "client no-show",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 9012 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:14.369Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 571
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:14.650Z",
+    "payload": {
+      "id": "3456",
+      "action": "reschedule_appointment",
+      "reason": "client requested earlier slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 3456 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:15.313Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 650
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:15.593Z",
+    "payload": {
+      "id": "7890",
+      "action": "cancel_appointment",
+      "reason": "duplicate booking",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 7890 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:15.858Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 254
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:16.137Z",
+    "payload": {
+      "id": "1122",
+      "action": "reschedule_appointment",
+      "reason": "client requested later slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 1122 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:16.452Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 304
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:16.731Z",
+    "payload": {
+      "id": "3344",
+      "action": "cancel_appointment",
+      "reason": "client unavailable",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 3344 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:16.996Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 259
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:17.275Z",
+    "payload": {
+      "id": "5566",
+      "action": "reschedule_appointment",
+      "reason": "internal reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5566 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:17.508Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 217
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:17.774Z",
+    "payload": {
+      "id": "7788",
+      "action": "cancel_appointment",
+      "reason": "client requested refund",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 7788 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:18.117Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 326
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:18.395Z",
+    "payload": {
+      "id": "9900",
+      "action": "reschedule_appointment",
+      "reason": "client requested weekend slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 9900 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:18.726Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 321
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:24.693Z",
+    "payload": {
+      "id": 4210,
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 4210 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:24.886Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 190
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T01:40:25.772Z",
+    "payload": {
+      "id": 5183,
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5183 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T01:40:26.385Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 608
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T12:25:18.653Z",
+    "payload": {
+      "id": "1234",
+      "action": "cancel_appointment",
+      "reason": "client requested cancellation",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 1234 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T12:25:18.787Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 123
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T12:25:19.089Z",
+    "payload": {
+      "id": "5678",
+      "action": "reschedule_appointment",
+      "reason": "client requested reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5678 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T12:25:19.363Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 265
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T12:25:19.654Z",
+    "payload": {
+      "id": "9012",
+      "action": "cancel_appointment",
+      "reason": "client no-show",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 9012 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T12:25:20.035Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 372
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T12:25:20.313Z",
+    "payload": {
+      "id": "3456",
+      "action": "reschedule_appointment",
+      "reason": "client requested earlier slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 3456 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T12:25:20.578Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 247
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T12:25:20.859Z",
+    "payload": {
+      "id": "7890",
+      "action": "cancel_appointment",
+      "reason": "duplicate booking",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 7890 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T12:25:21.356Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 494
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T12:25:21.629Z",
+    "payload": {
+      "id": "1122",
+      "action": "reschedule_appointment",
+      "reason": "client requested later slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 1122 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T12:25:22.102Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 460
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T12:25:22.368Z",
+    "payload": {
+      "id": "3344",
+      "action": "cancel_appointment",
+      "reason": "client unavailable",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 3344 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T12:25:22.867Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 489
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T12:25:23.149Z",
+    "payload": {
+      "id": "5566",
+      "action": "reschedule_appointment",
+      "reason": "internal reschedule",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 5566 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T12:25:23.541Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 389
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T12:25:23.821Z",
+    "payload": {
+      "id": "7788",
+      "action": "cancel_appointment",
+      "reason": "client requested refund",
+      "status": "cancelled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 7788 cancelado com sucesso. Reembolso/processamento pendente.",
+      "status": "success",
+      "processedAt": "2025-11-01T12:25:24.341Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 516
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  },
+  {
+    "receivedAt": "2025-11-01T12:25:24.621Z",
+    "payload": {
+      "id": "9900",
+      "action": "reschedule_appointment",
+      "reason": "client requested weekend slot",
+      "status": "scheduled"
+    },
+    "aiResponse": {
+      "message": "Agendamento 9900 reagendado para o próximo horário disponível.",
+      "status": "success",
+      "processedAt": "2025-11-01T12:25:24.996Z",
+      "engine": "FutureFund VAPI Mock v1.0",
+      "processingTimeMs": 358
+    },
+    "engine": "FutureFund VAPI Mock v1.0"
+  }
+]

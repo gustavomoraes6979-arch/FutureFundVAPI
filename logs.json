@@ -1,0 +1,112 @@
+[
+  {
+    "appointment_id": "1234",
+    "action": "cancel_appointment",
+    "reason": "client requested cancellation",
+    "status": "cancelled",
+    "timestamp": "29/10/2025, 21:50:15",
+    "result": "success",
+    "httpStatus": 200,
+    "responseBody": "This URL has no default content configured. <a href=\"https://webhook.site/#!/edit/65cf52b3-fbf4-4a27-a46a-eaf46578991b\">Change response in Webhook.site</a>.",
+    "errorMessage": null
+  },
+  {
+    "appointment_id": "5678",
+    "action": "reschedule_appointment",
+    "reason": "client requested reschedule",
+    "status": "scheduled",
+    "timestamp": "29/10/2025, 21:50:16",
+    "result": "success",
+    "httpStatus": 200,
+    "responseBody": "This URL has no default content configured. <a href=\"https://webhook.site/#!/edit/65cf52b3-fbf4-4a27-a46a-eaf46578991b\">Change response in Webhook.site</a>.",
+    "errorMessage": null
+  },
+  {
+    "appointment_id": "9012",
+    "action": "cancel_appointment",
+    "reason": "client no-show",
+    "status": "cancelled",
+    "timestamp": "29/10/2025, 21:50:16",
+    "result": "success",
+    "httpStatus": 200,
+    "responseBody": "This URL has no default content configured. <a href=\"https://webhook.site/#!/edit/65cf52b3-fbf4-4a27-a46a-eaf46578991b\">Change response in Webhook.site</a>.",
+    "errorMessage": null
+  },
+  {
+    "appointment_id": "3456",
+    "action": "reschedule_appointment",
+    "reason": "client requested earlier slot",
+    "status": "scheduled",
+    "timestamp": "29/10/2025, 21:50:16",
+    "result": "success",
+    "httpStatus": 200,
+    "responseBody": "This URL has no default content configured. <a href=\"https://webhook.site/#!/edit/65cf52b3-fbf4-4a27-a46a-eaf46578991b\">Change response in Webhook.site</a>.",
+    "errorMessage": null
+  },
+  {
+    "appointment_id": "7890",
+    "action": "cancel_appointment",
+    "reason": "duplicate booking",
+    "status": "cancelled",
+    "timestamp": "29/10/2025, 21:50:17",
+    "result": "success",
+    "httpStatus": 200,
+    "responseBody": "This URL has no default content configured. <a href=\"https://webhook.site/#!/edit/65cf52b3-fbf4-4a27-a46a-eaf46578991b\">Change response in Webhook.site</a>.",
+    "errorMessage": null
+  },
+  {
+    "appointment_id": "1122",
+    "action": "reschedule_appointment",
+    "reason": "client requested later slot",
+    "status": "scheduled",
+    "timestamp": "29/10/2025, 21:50:17",
+    "result": "success",
+    "httpStatus": 200,
+    "responseBody": "This URL has no default content configured. <a href=\"https://webhook.site/#!/edit/65cf52b3-fbf4-4a27-a46a-eaf46578991b\">Change response in Webhook.site</a>.",
+    "errorMessage": null
+  },
+  {
+    "appointment_id": "3344",
+    "action": "cancel_appointment",
+    "reason": "client unavailable",
+    "status": "cancelled",
+    "timestamp": "29/10/2025, 21:50:17",
+    "result": "success",
+    "httpStatus": 200,
+    "responseBody": "This URL has no default content configured. <a href=\"https://webhook.site/#!/edit/65cf52b3-fbf4-4a27-a46a-eaf46578991b\">Change response in Webhook.site</a>.",
+    "errorMessage": null
+  },
+  {
+    "appointment_id": "5566",
+    "action": "reschedule_appointment",
+    "reason": "internal reschedule",
+    "status": "scheduled",
+    "timestamp": "29/10/2025, 21:50:17",
+    "result": "success",
+    "httpStatus": 200,
+    "responseBody": "This URL has no default content configured. <a href=\"https://webhook.site/#!/edit/65cf52b3-fbf4-4a27-a46a-eaf46578991b\">Change response in Webhook.site</a>.",
+    "errorMessage": null
+  },
+  {
+    "appointment_id": "7788",
+    "action": "cancel_appointment",
+    "reason": "client requested refund",
+    "status": "cancelled",
+    "timestamp": "29/10/2025, 21:50:18",
+    "result": "success",
+    "httpStatus": 200,
+    "responseBody": "This URL has no default content configured. <a href=\"https://webhook.site/#!/edit/65cf52b3-fbf4-4a27-a46a-eaf46578991b\">Change response in Webhook.site</a>.",
+    "errorMessage": null
+  },
+  {
+    "appointment_id": "9900",
+    "action": "reschedule_appointment",
+    "reason": "client requested weekend slot",
+    "status": "scheduled",
+    "timestamp": "29/10/2025, 21:50:18",
+    "result": "success",
+    "httpStatus": 200,
+    "responseBody": "This URL has no default content configured. <a href=\"https://webhook.site/#!/edit/65cf52b3-fbf4-4a27-a46a-eaf46578991b\">Change response in Webhook.site</a>.",
+    "errorMessage": null
+  }
+]

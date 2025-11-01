@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1234",
+    "action": "cancel_appointment",
+    "reason": "client requested cancellation",
+    "status": "cancelled"
+  },
+  {
+    "id": "5678",
+    "action": "reschedule_appointment",
+    "reason": "client requested reschedule",
+    "status": "scheduled"
+  },
+  {
+    "id": "9012",
+    "action": "cancel_appointment",
+    "reason": "client no-show",
+    "status": "cancelled"
+  },
+  {
+    "id": "3456",
+    "action": "reschedule_appointment",
+    "reason": "client requested earlier slot",
+    "status": "scheduled"
+  },
+  {
+    "id": "7890",
+    "action": "cancel_appointment",
+    "reason": "duplicate booking",
+    "status": "cancelled"
+  },
+  {
+    "id": "1122",
+    "action": "reschedule_appointment",
+    "reason": "client requested later slot",
+    "status": "scheduled"
+  },
+  {
+    "id": "3344",
+    "action": "cancel_appointment",
+    "reason": "client unavailable",
+    "status": "cancelled"
+  },
+  {
+    "id": "5566",
+    "action": "reschedule_appointment",
+    "reason": "internal reschedule",
+    "status": "scheduled"
+  },
+  {
+    "id": "7788",
+    "action": "cancel_appointment",
+    "reason": "client requested refund",
+    "status": "cancelled"
+  },
+  {
+    "id": "9900",
+    "action": "reschedule_appointment",
+    "reason": "client requested weekend slot",
+    "status": "scheduled"
+  }
+]
